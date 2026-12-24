@@ -1,0 +1,19 @@
+# TruthTrace backend dependencies.
+# Packages are listed as comments until the stack is chosen and features are implemented.
+#
+# Web framework (pick one later):
+# fastapi
+# uvicorn
+# flask
+#
+# Database:
+# mysql-connector-python
+# sqlalchemy
+#
+# Data processing:
+# pandas
+#
+# NLP (pick libraries later):
+# nltk
+# spacy
+# textblob
