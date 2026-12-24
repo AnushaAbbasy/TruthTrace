@@ -17,7 +17,9 @@ frontend/build/
 frontend/dist/
 
 # Local data (keep folder placeholders)
+# Ignore temporary files, but keep original datasets
 data/raw/*
+!data/raw/*.csv
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
