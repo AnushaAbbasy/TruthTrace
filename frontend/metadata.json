@@ -1,0 +1,6 @@
+{
+  "name": "TruthTrace",
+  "description": "Product review analysis platform for identifying trustworthy feedback, sentiment patterns, common complaints, and product reliability insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
