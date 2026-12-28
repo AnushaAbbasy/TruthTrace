@@ -30,6 +30,8 @@ COMPLAINT_KEYWORDS = {
 
 def load_reviews(csv_path):
     """Read the review CSV. Raise a clear error if the file or columns are missing."""
+        # Convert string paths into Path objects
+    csv_path = Path(csv_path)
     if not csv_path.is_file():
         raise FileNotFoundError(
             "Could not find the review file:\n"
