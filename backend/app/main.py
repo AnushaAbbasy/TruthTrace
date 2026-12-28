@@ -1,5 +1,5 @@
 """
-Minimal FastAPI application for TruthTrace (Step 1).
+Minimal FastAPI application for TruthTrace (Step 2).
 
 Run from the backend/ directory:
     uvicorn app.main:app --reload
@@ -10,11 +10,14 @@ from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 from sqlalchemy.exc import SQLAlchemyError
 
+from app.api.routes import router as api_router
 from app.services.db import DATABASE_URL, check_database
 
 logger = logging.getLogger("truthtrace.health")
 
-app = FastAPI(title="TruthTrace API", version="0.1.0")
+app = FastAPI(title="TruthTrace API", version="0.2.0")
+
+app.include_router(api_router)
 
 
 @app.get("/health")
