@@ -13,9 +13,6 @@ sys.path.insert(0, str(nlp_engine_path))
 
 from review_statistics import calculate_review_statistics
 
-# ==========================================
-# STAGE 4: REVIEW STATISTICS TESTS
-# ==========================================
 
 
 # Test 1: Check correct total review count
